@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dantedantonio7-glitch.github.io/Karate-combat-K.S.C/sitemap.xml
